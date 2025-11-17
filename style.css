@@ -90,7 +90,7 @@ main{
     flex-direction: column;
     gap: 5px;
     justify-content: flex-start;
-    align-items: flex-start;
+    align-items: center;
     width: 50%;
 }
 
@@ -111,6 +111,7 @@ main{
     padding: 5px;
     border-radius: 10px;
     background-color: burlywood;
+    flex-basis: fit-content; 
     
     
     

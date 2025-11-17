@@ -14,7 +14,8 @@ button.addEventListener("click", function () {
   li.innerHTML = `<span class="list_data">${data}</span>
               <button class="del"><h3>X</h3></button>`;
   input.value='';
-  li.addEventListener("click", function(){
+  let delBut = document.querySelector(".del")
+  delBut.addEventListener("click", function(){
     li.remove();
   })
 });
